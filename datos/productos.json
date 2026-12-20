@@ -1,0 +1,198 @@
+{
+  "productos": [
+    {
+      "producto_id": "P001",
+      "nombre": "Producto 1",
+      "categoria": {
+        "id": 2,
+        "nombre": "Monitores"
+      },
+      "precio_lista": 257.57
+    },
+    {
+      "producto_id": "P002",
+      "nombre": "Producto 2",
+      "categoria": {
+        "id": 3,
+        "nombre": "Almacenamiento"
+      },
+      "precio_lista": 14.88
+    },
+    {
+      "producto_id": "P003",
+      "nombre": "Producto 3",
+      "categoria": {
+        "id": 4,
+        "nombre": "Redes"
+      },
+      "precio_lista": 113.64
+    },
+    {
+      "producto_id": "P004",
+      "nombre": "Producto 4",
+      "categoria": {
+        "id": 1,
+        "nombre": "Perifericos"
+      },
+      "precio_lista": null
+    },
+    {
+      "producto_id": "P005",
+      "nombre": "Producto 5",
+      "categoria": {
+        "id": 2,
+        "nombre": "Monitores"
+      },
+      "precio_lista": 295.91
+    },
+    {
+      "producto_id": "P006",
+      "nombre": "Producto 6",
+      "categoria": {
+        "id": 3,
+        "nombre": "Almacenamiento"
+      },
+      "precio_lista": 272.3
+    },
+    {
+      "producto_id": "P007",
+      "nombre": "Producto 7",
+      "categoria": {
+        "id": 4,
+        "nombre": "Redes"
+      },
+      "precio_lista": 357.41
+    },
+    {
+      "producto_id": "P008",
+      "nombre": "Producto 8",
+      "categoria": {
+        "id": 1,
+        "nombre": "Perifericos"
+      },
+      "precio_lista": -10.0
+    },
+    {
+      "producto_id": "P009",
+      "nombre": "Producto 9",
+      "categoria": {
+        "id": 2,
+        "nombre": "Monitores"
+      },
+      "precio_lista": 171.66
+    },
+    {
+      "producto_id": "P010",
+      "nombre": "Producto 10",
+      "categoria": {
+        "id": 3,
+        "nombre": "Almacenamiento"
+      },
+      "precio_lista": 16.77
+    },
+    {
+      "producto_id": "P011",
+      "nombre": "Producto 11",
+      "categoria": {
+        "id": 4,
+        "nombre": "Redes"
+      },
+      "precio_lista": 91.36
+    },
+    {
+      "producto_id": "P012",
+      "nombre": "Producto 12",
+      "precio_lista": 204.62
+    },
+    {
+      "producto_id": "P013",
+      "nombre": "Producto 13",
+      "categoria": {
+        "id": 2,
+        "nombre": "Monitores"
+      },
+      "precio_lista": 15.48
+    },
+    {
+      "producto_id": "P014",
+      "nombre": "Producto 14",
+      "categoria": {
+        "id": 3,
+        "nombre": "Almacenamiento"
+      },
+      "precio_lista": 83.54
+    },
+    {
+      "producto_id": "P015",
+      "nombre": "Producto 15",
+      "categoria": {
+        "id": 4,
+        "nombre": "Redes"
+      },
+      "precio_lista": 261.7
+    },
+    {
+      "producto_id": "P016",
+      "nombre": "Producto 16",
+      "categoria": {
+        "id": 1,
+        "nombre": "Perifericos"
+      },
+      "precio_lista": 220.25
+    },
+    {
+      "producto_id": "P017",
+      "nombre": "Producto 17",
+      "categoria": {
+        "id": 2,
+        "nombre": "Monitores"
+      },
+      "precio_lista": 92.07
+    },
+    {
+      "producto_id": "P018",
+      "nombre": "Producto 18",
+      "categoria": {
+        "id": 3,
+        "nombre": "Almacenamiento"
+      },
+      "precio_lista": 237.76
+    },
+    {
+      "producto_id": "P019",
+      "nombre": "Producto 19",
+      "categoria": {
+        "id": 4,
+        "nombre": "Redes"
+      },
+      "precio_lista": 324.73
+    },
+    {
+      "producto_id": "P020",
+      "nombre": "Producto 20",
+      "categoria": {
+        "id": 1,
+        "nombre": "Perifericos"
+      },
+      "precio_lista": 7.57
+    },
+    {
+      "producto_id": "P001",
+      "nombre": "Producto 1",
+      "categoria": {
+        "id": 2,
+        "nombre": "Monitores"
+      },
+      "precio_lista": 257.57
+    },
+    {
+      "producto_id": "P006",
+      "nombre": "Producto 6",
+      "categoria": {
+        "id": 3,
+        "nombre": "Almacenamiento"
+      },
+      "precio_lista": 272.3
+    }
+  ]
+}
